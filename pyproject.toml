@@ -1,0 +1,9 @@
+[project]
+name = "dirtree-prune"
+version = "0.1.0"
+description = "Print a directory tree with depth, size and ignore pruning."
+authors = [{ name = "Tobias Meijer" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+dirtree = "dirtree.cli:main"
